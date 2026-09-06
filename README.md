@@ -8,6 +8,31 @@ These days, I focus on making AI systems **reliable, cost-efficient, and useful 
 
 ---
 
+## 💼 Experience
+
+### Software Engineer - Krut AI
+
+*Feb 2026 - Present · Noida, India*
+
+- Designed a **4-agent orchestration system** spanning planning, code generation, validation, and deployment.
+- Reduced AI inference costs by **50%** through context engineering, prompt restructuring, context pruning, and token-budget optimization.
+- Built a **3-provider LLM orchestrator** across OpenAI, Anthropic, and Gemini with automatic failover.
+- Created restorable agent checkpoints with code-state tracking, diff inspection, rollback APIs, and editor integrations.
+- Developed a multi-user MCP integration layer with OAuth 2.0 + PKCE, encrypted token storage, and streaming tool execution.
+- Implemented custom-domain infrastructure with DNS verification, automated TLS, Kubernetes ingress, and cert-manager.
+
+### Software Engineer - Accountant AI
+
+*Jun 2024 - Jan 2026 · Noida, India*
+
+- Built a **5-stage document automation pipeline** connecting email ingestion, OCR, LLM extraction, Excel export, and QuickBooks.
+- Eliminated manual invoice data entry and built direct synchronization with accounting transactions.
+- Developed scheduled email workflows using Celery Beat with hourly, daily, and custom cron execution.
+- Led the migration from Docker Compose to Kubernetes using Helm, HPA, and production health checks.
+- Built Redis-backed notification infrastructure with asynchronous workers, reusable templates, and automated tests.
+
+---
+
 ## 🧠 What I build
 
 ### 🤖 Agentic AI & developer platforms
