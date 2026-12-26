@@ -52,6 +52,14 @@ A multi-tenant AI voice SaaS for generating speech from system and custom voices
 - Google authentication, scoped voice libraries, and generation history
 - Typed API integration from generation through audio storage
 
+### 💬 [Pagewise](https://github.com/AshwaniKharwar/pagewise) - AI customer support assistant
+
+An embeddable assistant that answers customer questions using a team's website and support documents. [Try Pagewise](https://pagewise.ashwanikharwar.dev/).
+
+- Built assistant-scoped retrieval with pgvector and PostgreSQL full-text search, and streamed Gemini replies via Server-Sent Events.
+- Tested English and Hindi retrieval, isolation between assistants, and fallback to configured support contacts.
+- Built a PostgreSQL indexing queue with job leases and bounded retries, and tested recovery after worker failure.
+
 ### 🎓 [StudyNotion](https://github.com/AshwaniKharwar/studyNotion) - full-stack EdTech platform
 
 A MERN learning platform supporting course discovery, enrollment, video-based learning, progress tracking, instructor publishing workflows, payments, and ratings.
